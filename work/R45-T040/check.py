@@ -114,6 +114,7 @@ def main():
             {"input": [3, 7], "expected": "Optional.empty", "actual": "Optional.empty"},
             {"input": [5, 5, 5, 2], "expected": "Optional[5]", "actual": "Optional[5]"},
         ],
+        "source_preconditions": "BoyerMoore.java:22 accepts int[]; lines 27-33 count and return the optional result; line 79 uses the strict majority boundary.",
         "protected_condition": "BoyerMoore.java:79 requires 2 * count > totalCount; exactly half is not a majority.",
         "mutation_check": {
             "temporary_change": original_line + " -> " + mutant_line,

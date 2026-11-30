@@ -13,6 +13,8 @@ public class BoyerMooreTest {
 
     @Test
     void exactlyHalfIsNotMajorityAndInputsArePreserved() {
+        // Source preconditions: BoyerMoore.java:22 accepts int[]; lines 27-33 return
+        // Optional.empty when the candidate does not meet the strict majority test at line 79.
         int[] tie = {3, 7};
         int[] tieBefore = Arrays.copyOf(tie, tie.length);
         int[] majority = {5, 5, 5, 2};
